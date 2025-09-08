@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JS Mini Project — Greeting & Interactivity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1 id="title">Welcome to JS Module 6</h1>
+
+    <section class="card">
+      <h2>Greet Me</h2>
+      <label for="name">Your name:</label>
+      <input id="name" type="text" placeholder="Type your name">
+      <button id="greetBtn">Greet me</button>
+      <button id="clearBtn">Clear</button>
+      <p id="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Change Background</h2>
+      <button id="bgRed">Red</button>
+      <button id="bgGreen">Green</button>
+      <button id="bgRandom">Random</button>
+    </section>
+
+    <section class="card">
+      <h2>Print Numbers</h2>
+      <label for="count">Print numbers up to:</label>
+      <input id="count" type="number" min="1" value="5">
+      <button id="printBtn">Print</button>
+      <ul id="numberList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Show / Hide Info</h2>
+      <button id="toggleInfo">Show info</button>
+      <div id="info" class="hidden">
+        <p>This paragraph is toggled using JavaScript (DOM manipulation).</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
